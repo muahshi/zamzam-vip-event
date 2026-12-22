@@ -13,8 +13,8 @@
       --gold: #c5a467;
       --gold-dark: #8a6d3b;
       --obsidian: #0b0c0b;
-      --glass: rgba(24, 26, 24, 0.72);
-      --glass-hover: rgba(34, 37, 34, 0.9);
+      --glass: rgba(24, 26, 24, 0.75);
+      --glass-hover: rgba(34, 37, 34, 0.92);
       --border: rgba(197, 164, 103, 0.28);
       --text: #f6f3ec;
       --muted: #b8b1a3;
@@ -115,31 +115,6 @@
       letter-spacing: 0.5px;
     }
 
-    /* Rule Alert Box */
-    .rule-box {
-      background: linear-gradient(135deg, rgba(138, 109, 59, 0.24), rgba(197, 164, 103, 0.08));
-      border: 1px solid var(--gold);
-      border-radius: 12px;
-      padding: 12px 14px;
-      margin: 18px 0 16px;
-      box-shadow: 0 4px 18px rgba(197, 164, 103, 0.12);
-    }
-
-    .rule-title {
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 1.2px;
-      color: var(--gold-light);
-      text-transform: uppercase;
-      margin-bottom: 4px;
-    }
-
-    .rule-desc {
-      font-size: 11.5px;
-      line-height: 1.45;
-      color: #ffffff;
-    }
-
     /* Section Divider */
     .section-label {
       font-size: 9.5px;
@@ -160,6 +135,93 @@
       height: 1px;
       width: 24px;
       background: var(--border);
+    }
+
+    /* VIP Check-in Card */
+    .checkin-card {
+      background: var(--glass);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+      text-align: left;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .checkin-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 17px;
+      color: var(--gold-light);
+      margin-bottom: 4px;
+      text-align: center;
+    }
+
+    .checkin-sub {
+      font-size: 10.5px;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 14px;
+      line-height: 1.4;
+    }
+
+    .form-group {
+      margin-bottom: 10px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .form-group input {
+      width: 100%;
+      background: rgba(12, 13, 12, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      color: #fff;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus {
+      border-color: var(--gold-light);
+    }
+
+    .submit-btn {
+      width: 100%;
+      margin-top: 6px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dark));
+      border: none;
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #0f1110;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(197, 164, 103, 0.25);
+    }
+
+    .submit-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* Follow Section (Shown after Details) */
+    #followSection {
+      display: none;
     }
 
     /* Link Cards */
@@ -240,104 +302,21 @@
       color: #7ee787;
     }
 
-    /* VIP Check-in Card */
-    .checkin-card {
-      background: var(--glass);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
-      margin-bottom: 14px;
-      text-align: left;
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-    }
-
-    .checkin-title {
-      font-family: 'Playfair Display', serif;
-      font-size: 16px;
-      color: var(--gold-light);
-      margin-bottom: 4px;
-      text-align: center;
-    }
-
-    .checkin-sub {
-      font-size: 10.5px;
-      color: var(--muted);
-      text-align: center;
-      margin-bottom: 14px;
-      line-height: 1.4;
-    }
-
-    .form-group {
-      margin-bottom: 10px;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 10px;
-      font-weight: 600;
-      color: var(--gold);
-      letter-spacing: 0.8px;
-      text-transform: uppercase;
-      margin-bottom: 4px;
-    }
-
-    .form-group input {
-      width: 100%;
-      background: rgba(12, 13, 12, 0.85);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 12px;
-      font-size: 12.5px;
-      color: #fff;
-      outline: none;
-      transition: border-color 0.2s;
-    }
-
-    .form-group input:focus {
-      border-color: var(--gold-light);
-    }
-
-    .submit-btn {
-      width: 100%;
-      margin-top: 6px;
-      background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dark));
-      border: none;
-      border-radius: 10px;
-      padding: 12px;
-      font-size: 12px;
-      font-weight: 700;
-      color: #0f1110;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      box-shadow: 0 6px 18px rgba(197, 164, 103, 0.25);
-      transition: transform 0.15s ease, opacity 0.2s;
-    }
-
-    .submit-btn:active {
-      transform: scale(0.98);
-    }
-
     /* Unlocked Pass Box */
     .pass-unlocked {
       display: none;
-      background: linear-gradient(135deg, rgba(46, 160, 67, 0.18), rgba(197, 164, 103, 0.15));
+      background: linear-gradient(135deg, rgba(46, 160, 67, 0.2), rgba(197, 164, 103, 0.15));
       border: 1px solid #7ee787;
       border-radius: 12px;
       padding: 16px;
       text-align: center;
-      margin-top: 10px;
+      margin-top: 12px;
     }
 
     .pass-unlocked h3 {
       font-family: 'Playfair Display', serif;
       color: #7ee787;
-      font-size: 17px;
+      font-size: 18px;
       margin-bottom: 6px;
     }
 
@@ -345,7 +324,7 @@
       font-size: 11.5px;
       color: #fff;
       line-height: 1.5;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
     .wa-confirm-btn {
@@ -469,44 +448,15 @@
       <p class="event-tagline">Exclusive VIP &amp; Influencer Reel Pass</p>
     </div>
 
-    <!-- Mandatory Rule -->
-    <div class="rule-box">
-      <div class="rule-title"><i class="fa-solid fa-crown"></i> VIP Reel Pass Activation</div>
-      <div class="rule-desc">
-        Follow &amp; tag <strong>both</strong> official Instagram pages to activate your Reel Challenge entry &amp; meet the Zam Zam Brothers!
-      </div>
-    </div>
+    <!-- Step 1: Guest Details FIRST (Compulsory & Saved Immediately) -->
+    <div id="detailsSection">
+      <div class="section-label">Step 1 • Enter Your Details</div>
 
-    <!-- Step 1: Follow Both Pages -->
-    <div class="section-label">Step 1 • Follow Both Pages</div>
+      <div class="checkin-card">
+        <div class="checkin-title">VIP Guest Registration</div>
+        <div class="checkin-sub">Please enter your details to continue to the Instagram follow step &amp; unlock your VIP pass.</div>
 
-    <a href="https://www.instagram.com/zamzam_brothers_official" target="_blank" class="link-card" id="ig1" onclick="markFollowed('ig1')">
-      <div class="icon"><i class="fa-brands fa-instagram"></i></div>
-      <div class="content">
-        <div class="title">@zamzam_brothers_official <i class="fa-solid fa-circle-check badge-verified"></i></div>
-        <div class="sub">Zam Zam Brothers Official</div>
-      </div>
-      <span class="status-pill" id="ig1-status">Follow</span>
-    </a>
-
-    <a href="https://www.instagram.com/zamzamperfumes_official" target="_blank" class="link-card" id="ig2" onclick="markFollowed('ig2')">
-      <div class="icon"><i class="fa-brands fa-instagram"></i></div>
-      <div class="content">
-        <div class="title">@zamzamperfumes_official <i class="fa-solid fa-circle-check badge-verified"></i></div>
-        <div class="sub">Zam Zam Perfumes Official</div>
-      </div>
-      <span class="status-pill" id="ig2-status">Follow</span>
-    </a>
-
-    <!-- Step 2: Quick VIP Check-in -->
-    <div class="section-label">Step 2 • Activate VIP Check-In</div>
-
-    <div class="checkin-card">
-      <div id="checkinFormWrap">
-        <div class="checkin-title">Quick VIP Check-In</div>
-        <div class="checkin-sub">Show the unlocked pass at the welcome desk for smooth entry &amp; repost tracking.</div>
-
-        <form onsubmit="unlockPass(event)">
+        <form onsubmit="submitDetails(event)">
           <div class="form-group">
             <label for="guestName">Full Name *</label>
             <input type="text" id="guestName" placeholder="e.g. Ali Khan" required />
@@ -516,20 +466,45 @@
             <input type="text" id="guestIg" placeholder="e.g. @alikhan" required />
           </div>
           <div class="form-group">
-            <label for="guestPhone">WhatsApp Number (Optional)</label>
-            <input type="tel" id="guestPhone" placeholder="+971 5X XXX XXXX" />
+            <label for="guestPhone">Contact / WhatsApp Number *</label>
+            <input type="tel" id="guestPhone" placeholder="+971 5X XXX XXXX" required />
           </div>
           <button type="submit" class="submit-btn">
-            <i class="fa-solid fa-unlock-keyhole"></i> Unlock VIP Entry Pass
+            Continue to Step 2 <i class="fa-solid fa-arrow-right"></i>
           </button>
         </form>
       </div>
+    </div>
+
+    <!-- Step 2: Follow Both Pages (Zam Zam Perfumes FIRST, then Brothers) -->
+    <div id="followSection">
+      <div class="section-label">Step 2 • Follow Both Pages to Unlock</div>
+
+      <!-- 1st: Zam Zam Perfumes -->
+      <a href="https://www.instagram.com/zamzamperfumes_official" target="_blank" class="link-card" id="igPerfumes" onclick="markFollowed('perfumes')">
+        <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+        <div class="content">
+          <div class="title">@zamzamperfumes_official <i class="fa-solid fa-circle-check badge-verified"></i></div>
+          <div class="sub">1. Follow Zam Zam Perfumes Official</div>
+        </div>
+        <span class="status-pill" id="perfumes-status">Follow</span>
+      </a>
+
+      <!-- 2nd: Zam Zam Brothers -->
+      <a href="https://www.instagram.com/zamzam_brothers_official" target="_blank" class="link-card" id="igBrothers" onclick="markFollowed('brothers')">
+        <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+        <div class="content">
+          <div class="title">@zamzam_brothers_official <i class="fa-solid fa-circle-check badge-verified"></i></div>
+          <div class="sub">2. Follow Zam Zam Brothers Official</div>
+        </div>
+        <span class="status-pill" id="brothers-status">Follow</span>
+      </a>
 
       <div class="pass-unlocked" id="passUnlocked">
-        <h3><i class="fa-solid fa-circle-check"></i> VIP Pass Activated!</h3>
+        <h3><i class="fa-solid fa-circle-check"></i> VIP Pass Unlocked!</h3>
         <p id="passDetails"></p>
         <a href="#" id="waSendLink" target="_blank" class="wa-confirm-btn">
-          <i class="fa-brands fa-whatsapp"></i> Save Check-in on WhatsApp
+          <i class="fa-brands fa-whatsapp"></i> Send Confirmation on WhatsApp
         </a>
       </div>
     </div>
@@ -586,62 +561,66 @@
     </div>
   </div>
 
-  <div class="toast" id="toast">Hashtags copied!</div>
+  <div class="toast" id="toast">Done!</div>
 
   <script>
     const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyzJkj00GTfvZKKMRxnz8Yh-kKiNloqkwn0SCX-1IhXmqT4C86flyRp8RpBmrzkQ1oExQ/exec";
-    const followedState = { ig1: false, ig2: false };
+    let guestData = { name: "", ig: "", phone: "" };
+    const followedState = { perfumes: false, brothers: false };
 
-    function markFollowed(id) {
-      followedState[id] = true;
-      const card = document.getElementById(id);
-      const pill = document.getElementById(id + '-status');
-      card.classList.add('followed');
-      pill.innerText = 'Done ✓';
-    }
-
-    function unlockPass(e) {
-      e.preventDefault();
-
-      // Strictly block unlock until BOTH Instagram buttons are tapped
-      if (!followedState.ig1 || !followedState.ig2) {
-        showToast("Please follow BOTH Instagram pages first!");
-        return;
-      }
-
-      const name = document.getElementById('guestName').value.trim();
-      const ig = document.getElementById('guestIg').value.trim();
-      const phone = document.getElementById('guestPhone').value.trim() || 'Not provided';
-
+    function saveToSheet(statusText) {
       const payload = {
-        name: name,
-        ig: ig,
-        phone: phone,
-        followedBrothers: followedState.ig1,
-        followedPerfumes: followedState.ig2
+        name: guestData.name,
+        ig: guestData.ig,
+        phone: guestData.phone,
+        followedPerfumes: followedState.perfumes,
+        followedBrothers: followedState.brothers,
+        passStatus: statusText
       };
 
-      // Send entry directly to Google Sheet
       fetch(GOOGLE_SCRIPT_URL, {
         method: "POST",
         mode: "no-cors",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload)
       }).catch(err => console.error("Sheet log error:", err));
+    }
 
-      // Show unlocked VIP pass
-      document.getElementById('checkinFormWrap').style.display = 'none';
-      const unlocked = document.getElementById('passUnlocked');
-      unlocked.style.display = 'block';
+    function submitDetails(e) {
+      e.preventDefault();
+      guestData.name = document.getElementById('guestName').value.trim();
+      guestData.ig = document.getElementById('guestIg').value.trim();
+      guestData.phone = document.getElementById('guestPhone').value.trim();
 
-      document.getElementById('passDetails').innerHTML =
-        `Welcome, <strong>${name}</strong> (${ig})!<br>Your VIP Check-in is saved. Show this screen at the entrance desk.`;
+      // Immediately save guest details to Google Sheet!
+      saveToSheet("Details Submitted");
 
-      const msg = encodeURIComponent(
-        `VIP Check-In Confirmed ✅\nName: ${name}\nInstagram: ${ig}\nWhatsApp: ${phone}\nEvent: Zam Zam Perfumes Meet & Greet (23 Dec)`
-      );
-      document.getElementById('waSendLink').href = `https://wa.me/971521008994?text=${msg}`;
-      showToast('VIP Entry Pass Unlocked & Saved!');
+      // Show Step 2 (Follow both pages)
+      document.getElementById('detailsSection').style.display = 'none';
+      document.getElementById('followSection').style.display = 'block';
+      showToast('Details saved! Now follow both pages.');
+    }
+
+    function markFollowed(which) {
+      followedState[which] = true;
+      const cardId = which === 'perfumes' ? 'igPerfumes' : 'igBrothers';
+      document.getElementById(cardId).classList.add('followed');
+      document.getElementById(which + '-status').innerText = 'Done ✓';
+
+      // When BOTH pages are followed, unlock VIP Pass & log final unlocked status
+      if (followedState.perfumes && followedState.brothers) {
+        saveToSheet("Unlocked");
+        const unlocked = document.getElementById('passUnlocked');
+        unlocked.style.display = 'block';
+        document.getElementById('passDetails').innerHTML =
+          `Welcome, <strong>${guestData.name}</strong> (${guestData.ig})!<br>Show this screen at the entrance desk.`;
+
+        const msg = encodeURIComponent(
+          `VIP Pass Unlocked ✅\nName: ${guestData.name}\nInstagram: ${guestData.ig}\nContact: ${guestData.phone}\nFollowed: Both Pages\nEvent: Zam Zam Perfumes Meet & Greet (23 Dec)`
+        );
+        document.getElementById('waSendLink').href = `https://wa.me/971521008994?text=${msg}`;
+        showToast('VIP Entry Pass Unlocked!');
+      }
     }
 
     function copyHashtags() {
