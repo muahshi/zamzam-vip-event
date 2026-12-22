@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zam Zam Perfumes — VIP Meet & Greet | 1st Year Anniversary</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    :root {
+      --gold-light: #e5cfa0;
+      --gold: #c5a467;
+      --gold-dark: #8a6d3b;
+      --obsidian: #0b0c0b;
+      --glass: rgba(24, 26, 24, 0.72);
+      --glass-hover: rgba(34, 37, 34, 0.9);
+      --border: rgba(197, 164, 103, 0.28);
+      --text: #f6f3ec;
+      --muted: #b8b1a3;
+      --success: #2ea043;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: var(--obsidian);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 18px 14px 42px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(197, 164, 103, 0.16) 0%, transparent 55%),
+        radial-gradient(circle at 80% 80%, rgba(138, 109, 59, 0.08) 0%, transparent 45%);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+    }
+
+    /* Brand Header */
+    .header {
+      margin-bottom: 18px;
+    }
+
+    .logo-img {
+      max-width: 190px;
+      height: auto;
+      margin: 0 auto 6px;
+      display: block;
+      filter: drop-shadow(0 2px 10px rgba(197, 164, 103, 0.25));
+    }
+
+    .subtitle-top {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    /* Brothers Circular Gold Frame */
+    .brothers-frame {
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dark));
+      box-shadow: 0 10px 28px rgba(197, 164, 103, 0.28);
+    }
+
+    .brothers-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      border-radius: 50%;
+      background: #ffffff;
+      display: block;
+    }
+
+    .event-heading {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 0.8px;
+      margin-bottom: 4px;
+    }
+
+    .event-tagline {
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 0.5px;
+    }
+
+    /* Rule Alert Box */
+    .rule-box {
+      background: linear-gradient(135deg, rgba(138, 109, 59, 0.24), rgba(197, 164, 103, 0.08));
+      border: 1px solid var(--gold);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 18px 0 16px;
+      box-shadow: 0 4px 18px rgba(197, 164, 103, 0.12);
+    }
+
+    .rule-title {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .rule-desc {
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: #ffffff;
+    }
+
+    /* Section Divider */
+    .section-label {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin: 18px 0 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .section-label::before,
+    .section-label::after {
+      content: '';
+      height: 1px;
+      width: 24px;
+      background: var(--border);
+    }
+
+    /* Link Cards */
+    .link-card {
+      display: flex;
+      align-items: center;
+      background: var(--glass);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 15px;
+      margin-bottom: 10px;
+      text-decoration: none;
+      color: var(--text);
+      transition: all 0.25s ease;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .link-card:hover,
+    .link-card:active {
+      transform: translateY(-2px);
+      border-color: var(--gold-light);
+      background: var(--glass-hover);
+      box-shadow: 0 6px 20px rgba(197, 164, 103, 0.16);
+    }
+
+    .link-card.followed {
+      border-color: var(--success);
+      background: rgba(46, 160, 67, 0.12);
+    }
+
+    .link-card .icon {
+      font-size: 20px;
+      color: var(--gold-light);
+      width: 34px;
+      text-align: center;
+    }
+
+    .link-card .content {
+      flex: 1;
+      text-align: left;
+      padding-left: 8px;
+    }
+
+    .link-card .title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .badge-verified {
+      color: #3897f0;
+      font-size: 11.5px;
+    }
+
+    .link-card .sub {
+      font-size: 10.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .status-pill {
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 20px;
+      background: rgba(197, 164, 103, 0.16);
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .link-card.followed .status-pill {
+      background: rgba(46, 160, 67, 0.25);
+      color: #7ee787;
+    }
+
+    /* VIP Check-in Card */
+    .checkin-card {
+      background: var(--glass);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+      text-align: left;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .checkin-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 16px;
+      color: var(--gold-light);
+      margin-bottom: 4px;
+      text-align: center;
+    }
+
+    .checkin-sub {
+      font-size: 10.5px;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 14px;
+      line-height: 1.4;
+    }
+
+    .form-group {
+      margin-bottom: 10px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .form-group input {
+      width: 100%;
+      background: rgba(12, 13, 12, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      color: #fff;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus {
+      border-color: var(--gold-light);
+    }
+
+    .submit-btn {
+      width: 100%;
+      margin-top: 6px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dark));
+      border: none;
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #0f1110;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(197, 164, 103, 0.25);
+      transition: transform 0.15s ease, opacity 0.2s;
+    }
+
+    .submit-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* Unlocked Pass Box */
+    .pass-unlocked {
+      display: none;
+      background: linear-gradient(135deg, rgba(46, 160, 67, 0.18), rgba(197, 164, 103, 0.15));
+      border: 1px solid #7ee787;
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .pass-unlocked h3 {
+      font-family: 'Playfair Display', serif;
+      color: #7ee787;
+      font-size: 17px;
+      margin-bottom: 6px;
+    }
+
+    .pass-unlocked p {
+      font-size: 11.5px;
+      color: #fff;
+      line-height: 1.5;
+      margin-bottom: 10px;
+    }
+
+    .wa-confirm-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #25d366;
+      color: #08120a;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 20px;
+      text-decoration: none;
+    }
+
+    /* Info Boxes */
+    .info-box {
+      background: var(--glass);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 13px 15px;
+      margin-bottom: 10px;
+      text-align: left;
+    }
+
+    .info-box .tag {
+      font-size: 9px;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .info-box .main {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .info-box .sub {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Hashtags */
+    .hashtag-box {
+      background: rgba(18, 20, 18, 0.8);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .hashtags {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--gold-light);
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    .copy-btn {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border: none;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 7px 14px;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: #1c1f1c;
+      border: 1px solid var(--gold);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 9px 16px;
+      border-radius: 24px;
+      transition: transform 0.25s ease;
+      z-index: 999;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .footer {
+      margin-top: 22px;
+      font-size: 9px;
+      color: var(--muted);
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <img src="zamzam-logo.png" alt="Zam Zam Perfumes" class="logo-img" />
+      <div class="subtitle-top">Perfumes • 1st Year Anniversary</div>
+
+      <div class="brothers-frame">
+        <img src="brothers.jpg" alt="Zam Zam Brothers" class="brothers-photo" />
+      </div>
+      <h1 class="event-heading">Meet &amp; Greet</h1>
+      <p class="event-tagline">Exclusive VIP &amp; Influencer Reel Pass</p>
+    </div>
+
+    <!-- Mandatory Rule -->
+    <div class="rule-box">
+      <div class="rule-title"><i class="fa-solid fa-crown"></i> VIP Reel Pass Activation</div>
+      <div class="rule-desc">
+        Follow &amp; tag <strong>both</strong> official Instagram pages to activate your Reel Challenge entry &amp; meet the Zam Zam Brothers!
+      </div>
+    </div>
+
+    <!-- Step 1: Follow Both Pages -->
+    <div class="section-label">Step 1 • Follow Both Pages</div>
+
+    <a href="https://www.instagram.com/zamzam_brothers_official" target="_blank" class="link-card" id="ig1" onclick="markFollowed('ig1')">
+      <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+      <div class="content">
+        <div class="title">@zamzam_brothers_official <i class="fa-solid fa-circle-check badge-verified"></i></div>
+        <div class="sub">Zam Zam Brothers Official</div>
+      </div>
+      <span class="status-pill" id="ig1-status">Follow</span>
+    </a>
+
+    <a href="https://www.instagram.com/zamzamperfumes_official" target="_blank" class="link-card" id="ig2" onclick="markFollowed('ig2')">
+      <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+      <div class="content">
+        <div class="title">@zamzamperfumes_official <i class="fa-solid fa-circle-check badge-verified"></i></div>
+        <div class="sub">Zam Zam Perfumes Official</div>
+      </div>
+      <span class="status-pill" id="ig2-status">Follow</span>
+    </a>
+
+    <!-- Step 2: Quick VIP Check-in -->
+    <div class="section-label">Step 2 • Activate VIP Check-In</div>
+
+    <div class="checkin-card">
+      <div id="checkinFormWrap">
+        <div class="checkin-title">Quick VIP Check-In</div>
+        <div class="checkin-sub">Show the unlocked pass at the welcome desk for smooth entry &amp; repost tracking.</div>
+
+        <form onsubmit="unlockPass(event)">
+          <div class="form-group">
+            <label for="guestName">Full Name *</label>
+            <input type="text" id="guestName" placeholder="e.g. Ali Khan" required />
+          </div>
+          <div class="form-group">
+            <label for="guestIg">Instagram Handle *</label>
+            <input type="text" id="guestIg" placeholder="e.g. @alikhan" required />
+          </div>
+          <div class="form-group">
+            <label for="guestPhone">WhatsApp Number (Optional)</label>
+            <input type="tel" id="guestPhone" placeholder="+971 5X XXX XXXX" />
+          </div>
+          <button type="submit" class="submit-btn">
+            <i class="fa-solid fa-unlock-keyhole"></i> Unlock VIP Entry Pass
+          </button>
+        </form>
+      </div>
+
+      <div class="pass-unlocked" id="passUnlocked">
+        <h3><i class="fa-solid fa-circle-check"></i> VIP Pass Activated!</h3>
+        <p id="passDetails"></p>
+        <a href="#" id="waSendLink" target="_blank" class="wa-confirm-btn">
+          <i class="fa-brands fa-whatsapp"></i> Save Check-in on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Event Schedule -->
+    <div class="section-label">Event Schedule</div>
+
+    <div class="info-box">
+      <span class="tag"><i class="fa-solid fa-users"></i> Meet &amp; Greet (With Zam Zam Brothers)</span>
+      <div class="main">Wednesday, 23 December 2026</div>
+      <div class="sub">Exclusive interaction &amp; Reel opportunity with the brothers.</div>
+    </div>
+
+    <div class="info-box">
+      <span class="tag"><i class="fa-solid fa-tags"></i> 1st Year Anniversary Mega Sale</span>
+      <div class="main">24 December 2026 – 10 January 2027</div>
+      <div class="sub">Open Daily: 10:00 AM – 11:00 PM</div>
+    </div>
+
+    <!-- Hashtags -->
+    <div class="section-label">Reel Challenge Hashtags</div>
+    <div class="hashtag-box">
+      <div class="hashtags" id="hashtagText">
+        #ZamZamPerfumes #ZamZamBrothers #ZamZamReelChallenge #ZamZam1stAnniversary #DubaiPerfumes
+      </div>
+      <button class="copy-btn" onclick="copyHashtags()">
+        <i class="fa-regular fa-copy"></i> Copy All Hashtags
+      </button>
+    </div>
+
+    <!-- Location & RSVP -->
+    <div class="section-label">Venue &amp; Contact</div>
+
+    <a href="https://maps.google.com/?q=Dubai+Club+for+People+of+Determination" target="_blank" class="link-card">
+      <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+      <div class="content">
+        <div class="title">Dubai Club for People of Determination</div>
+        <div class="sub">Near Stadium Metro Station, Dubai</div>
+      </div>
+      <span class="status-pill">Maps</span>
+    </a>
+
+    <a href="https://wa.me/971521008994" target="_blank" class="link-card">
+      <div class="icon"><i class="fa-brands fa-whatsapp"></i></div>
+      <div class="content">
+        <div class="title">RSVP: FAZILA</div>
+        <div class="sub">+971 52 100 8994 • Tap to Chat</div>
+      </div>
+      <span class="status-pill">WhatsApp</span>
+    </a>
+
+    <div class="footer">
+      © 2026 Zam Zam Perfumes • Dubai, UAE
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Hashtags copied!</div>
+
+  <script>
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyzJkj00GTfvZKKMRxnz8Yh-kKiNloqkwn0SCX-1IhXmqT4C86flyRp8RpBmrzkQ1oExQ/exec";
+    const followedState = { ig1: false, ig2: false };
+
+    function markFollowed(id) {
+      followedState[id] = true;
+      const card = document.getElementById(id);
+      const pill = document.getElementById(id + '-status');
+      card.classList.add('followed');
+      pill.innerText = 'Done ✓';
+    }
+
+    function unlockPass(e) {
+      e.preventDefault();
+
+      // Strictly block unlock until BOTH Instagram buttons are tapped
+      if (!followedState.ig1 || !followedState.ig2) {
+        showToast("Please follow BOTH Instagram pages first!");
+        return;
+      }
+
+      const name = document.getElementById('guestName').value.trim();
+      const ig = document.getElementById('guestIg').value.trim();
+      const phone = document.getElementById('guestPhone').value.trim() || 'Not provided';
+
+      const payload = {
+        name: name,
+        ig: ig,
+        phone: phone,
+        followedBrothers: followedState.ig1,
+        followedPerfumes: followedState.ig2
+      };
+
+      // Send entry directly to Google Sheet
+      fetch(GOOGLE_SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      }).catch(err => console.error("Sheet log error:", err));
+
+      // Show unlocked VIP pass
+      document.getElementById('checkinFormWrap').style.display = 'none';
+      const unlocked = document.getElementById('passUnlocked');
+      unlocked.style.display = 'block';
+
+      document.getElementById('passDetails').innerHTML =
+        `Welcome, <strong>${name}</strong> (${ig})!<br>Your VIP Check-in is saved. Show this screen at the entrance desk.`;
+
+      const msg = encodeURIComponent(
+        `VIP Check-In Confirmed ✅\nName: ${name}\nInstagram: ${ig}\nWhatsApp: ${phone}\nEvent: Zam Zam Perfumes Meet & Greet (23 Dec)`
+      );
+      document.getElementById('waSendLink').href = `https://wa.me/971521008994?text=${msg}`;
+      showToast('VIP Entry Pass Unlocked & Saved!');
+    }
+
+    function copyHashtags() {
+      const text = document.getElementById('hashtagText').innerText.trim();
+      navigator.clipboard.writeText(text).then(() => {
+        showToast('Hashtags copied successfully!');
+      });
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.innerText = message;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2500);
+    }
+  </script>
+</body>
+</html>
